@@ -2,7 +2,7 @@
 FROM runpod/worker-comfyui:5.3.0-base
 
 # install custom nodes using comfy-cli
-RUN comfy-node-install comfyui-prompt-control
+RUN comfy-node-install comfyui-prompt-control save-image-extended-comfyui
 
 # download models using comfy-cli
 # the "--filename" is what you use in your ComfyUI workflow
